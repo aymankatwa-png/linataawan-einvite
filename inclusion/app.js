@@ -252,7 +252,7 @@ const sectionEl = i => i === 0 ? $('#hero') : $('#s' + i);
 function play(i, auto) {
   if (i < 0 || i > 5) return stopVoice();
   cur = i; chain = auto || chain;
-  au.src = `aud/${S.lang}_${i + 1}.mp3`; au.play().catch(() => { });
+  au.src = `aud/${S.lang}_${i + 1}.mp3?v=2`; au.play().catch(() => { });
   $('#player').hidden = false; $('#pTitle').textContent = `${t.part} ${i + 1} ${t.of} 6 · ${t.titles[i]}`;
   $('#tVoice').setAttribute('aria-pressed', 'true');
   const el = sectionEl(i); if (el) el.scrollIntoView({ behavior: S.rm ? 'auto' : 'smooth', block: 'start' });
