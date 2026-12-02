@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>المكان هو الحاجز · The Place Is the Barrier</title>
+<style>
+@font-face{font-family:Cairo;font-weight:700;src:url(fonts/Cairo_700Bold.ttf)}
+@font-face{font-family:Cairo;font-weight:900;src:url(fonts/Cairo_900Black.ttf)}
+@font-face{font-family:Montserrat;font-weight:900;src:url(fonts/Montserrat_900Black.ttf)}
+html,body{margin:0;height:100%;background:#0b0a2a;overflow:hidden;font-family:Cairo,system-ui,sans-serif;color:#fff}
+canvas{display:block;touch-action:none}
+#ui{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#211D70;z-index:5;padding:20px;box-sizing:border-box;overflow:auto}
+.pat{position:absolute;top:0;left:0;width:120px;transform:scaleX(-1)}
+.card{max-width:660px;text-align:center;position:relative}
+.logo{height:74px;max-width:80%;object-fit:contain}
+h1{font-weight:900;font-size:clamp(36px,8vw,68px);margin:18px 0 0;line-height:1.2}
+h1 span{color:#4FC2B6}
+h2{font-family:Montserrat,Cairo;font-weight:900;font-size:clamp(16px,3.4vw,24px);margin:4px 0 14px;direction:ltr;color:#FED60E}
+p{font-weight:700;font-size:clamp(15px,2.6vw,19px);margin:8px 0;line-height:1.7}
+p.en{direction:ltr}
+ul{list-style:none;padding:0;margin:14px 0;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+li{border:2px solid #ffffff66;border-radius:14px;padding:6px 14px;font-weight:700;font-size:15px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:22px 0 8px}
+button{font-family:Cairo;font-weight:900;font-size:21px;border:0;border-radius:18px;padding:16px 30px;cursor:pointer;min-height:64px}
+button:focus-visible{outline:4px solid #E1148D;outline-offset:3px}
+#bvr{background:#FED60E;color:#211D70}#bvr:disabled{opacity:.45}
+#b2d{background:transparent;color:#fff;border:3px solid #fff}
+#msg{min-height:22px;font-size:14px;font-weight:700;color:#FED60E}
+.row{display:flex;gap:24px;align-items:center;justify-content:center;margin-top:16px;direction:ltr;flex-wrap:wrap}
+.row img{height:40px}.row img.eu{height:62px}
+.b{font-size:13px;opacity:.9;margin-top:10px}
+#hint{position:fixed;bottom:14px;left:0;right:0;text-align:center;font-weight:700;font-size:15px;pointer-events:none;text-shadow:0 2px 8px #000}
+</style>
+<script type="importmap">{"imports":{"three":"./lib/three.module.min.js"}}</script>
+</head>
+<body>
+<div id="ui"><img class="pat" src="img/pattern.png" alt=""><div class="card">
+  <img class="logo" src="img/rc_w.png" alt="مركز الموارد طرابلس، مشروع لنتعاون">
+  <h1>المكان هو <span>الحاجز</span></h1>
+  <h2>THE PLACE IS THE BARRIER</h2>
+  <p>تجربة واقع افتراضي قصيرة، حوالي 4 دقائق. اجلس على كرسي، واتبع الصوت. كل ما تحتاجه: أن ترفع يدك أو تمدّها.</p>
+  <p class="en">A short VR experience, about 4 minutes. Sit on a chair and follow the voice. All you need: raise or reach a hand.</p>
+  <ul><li>تُتابَع بالصوت · Sound-led</li><li>من وضع الجلوس · Seated</li><li>نص مكتوب · Captions</li><li>تكمل وحدها · Continues by itself</li></ul>
+  <div class="btns"><button id="bvr">ادخل · Enter VR</button><button id="b2d">جرّب على الشاشة · Try on screen</button></div>
+  <div id="msg"></div>
+  <div class="row"><img src="img/partners_w.png" alt="Acted, VNG International, Moomken"><img class="eu" src="img/eu_w.png" alt="Funded by the European Union"></div>
+  <p class="b">أيام الشمول · اليوم العالمي للأشخاص ذوي الإعاقة · 5 و6 ديسمبر 2026 · <b>Build 1</b></p>
+</div></div>
+<div id="hint"></div>
+<script>window.BUILD="1";</script>
+<script type="module" src="app.js?v=1"></script>
+</body>
+</html>
