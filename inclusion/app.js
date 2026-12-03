@@ -4,8 +4,8 @@ const CONFIG = {
   phoneShown: '091-2617410',
   mapUrl: 'https://www.google.com/maps/search/?api=1&query=32.8745835%2C13.1329629',
   days: [
-    { start: '20261205T070000Z', end: '20261205T113000Z' },   // 09:00 to 13:30 Libya time
-    { start: '20261206T070000Z', end: '20261206T120000Z' }    // 09:00 to 14:00 Libya time
+    { start: '20261205T080000Z', end: '20261205T120000Z' },   // 10:00 to 14:00 Libya time
+    { start: '20261206T080000Z', end: '20261206T120000Z' }    // 10:00 to 14:00 Libya time
   ]
 };
 
@@ -21,36 +21,34 @@ const T = {
     sim1: 'هكذا تبدو الدعوة حين لا تُصمَّم للجميع.', sim2: 'هذه الدعوة صُمِّمت لتصل إلى الجميع.',
     lead: 'تتشرف منظمة ممكن، بالشراكة مع اليونيسف، وضمن مشروع لنتعاون الممول من الاتحاد الأوروبي، بدعوتكم إلى يومين من التعلّم والتجربة والحوار.',
     f1: 'السبت 5 والأحد 6 ديسمبر 2026', f1s: 'يومان متصلان',
-    f2: 'من الساعة 09:00 صباحاً', f2s: 'اليوم الأول حتى 13:30 · الثاني حتى 14:00',
+    f2: 'من 10:00 صباحاً إلى 14:00', f2s: 'في اليومين',
     f3: 'مركز الموارد طرابلس', f3s: 'حي الأندلس',
     listen: 'استمع لهذا الجزء', stopL: 'أوقف الصوت', tr: 'نص التعليق الصوتي',
     k2: 'الرحلة', t2: 'من الوعي إلى الفعل', i2: 'يومان صُمِّما كرحلة واحدة.',
-    d1: 'نتعلّم معاً', d1p: 'جلسة توعوية من ست وحدات قصيرة: من فهم أنفسنا إلى إزالة الحواجز.',
-    d2: 'نعيش ونتحاور', d2p: 'تجربة واقع افتراضي، ثم حلقة نقاش تنتهي بتوصيات عملية.',
+    d1: 'نتعلّم معاً', d1p: 'جلسة توعوية مبنية على حقيبة اليونيسف التدريبية: من فهم أنفسنا إلى الحقوق والمشاركة.',
+    d2: 'نعيش ونتحاور', d2p: 'لعبة الحياة، ثم حلقة نقاش، ثم تجربة واقع افتراضي، وختام بخطوات عملية.',
     day: 'اليوم', q2: 'الأشخاص ذوو الإعاقة ومنظماتهم شركاء في هذا الحوار، لا ضيوف فقط.',
-    k3: 'اليوم الأول · السبت 5 ديسمبر', t3: 'منظمات مجتمع مدني شاملة للجميع', i3: 'جلسة توعوية: فهم الإعاقة، والحقوق، والحواجز.',
-    time1: '09:00 إلى 13:30', type1: 'جلسة توعوية', unit: 'وحدة',
+    k3: 'اليوم الأول · السبت 5 ديسمبر', t3: 'من الوعي بالحقوق إلى المشاركة الفاعلة والشمول', i3: 'جلسة توعوية: فهم الإعاقة، والحقوق، والمشاركة.',
+    time1: '10:00 إلى 14:00', type1: 'جلسة توعوية', unit: 'وحدة', who1: 'المدرب: أحمد شلبيك',
     a1: [
-      ['09:00', 'التسجيل والترحيب', 'كلمة افتتاحية وتعريف بأهداف الجلسة.'],
-      ['09:30', 'من نحن؟', 'الهوية والتنوع، وفهم الإعاقة بعيداً عن الصور النمطية.', 1],
-      ['10:00', 'الوصمة الاجتماعية والتمييز', 'المفاهيم الخاطئة وأثرها على الأشخاص ذوي الإعاقة.', 2],
-      ['10:30', 'النهج القائم على حقوق الإنسان', 'الكرامة والمساواة وعدم التمييز.', 3],
-      ['11:00', 'استراحة قهوة', 'تعارف وضيافة.', 'br'],
-      ['11:30', 'المشاركة', 'مشاركة فاعلة وتمثيل في صنع القرار.', 4],
-      ['12:00', 'إزالة الحواجز وتقديم الدعم', 'الحواجز المكانية والتواصلية والمؤسسية والسلوكية، وطرق عملية لتجاوزها.', 5],
-      ['12:30', 'النهج القائم على الدعم الفردي', 'فهم احتياجات كل شخص والترتيبات التيسيرية المعقولة.', 6],
-      ['13:00', 'تأمل ونقاش وختام', 'أهم الخلاصات وتوصيات لممارسات أكثر شمولاً.']
+      ['10:00', 'التسجيل والترحيب', 'كلمة افتتاحية وتعريف بأهداف الجلسة.'],
+      ['10:30', 'من نحن؟', 'الهوية والتنوع، وفهم الإعاقة بعيداً عن الصور النمطية والافتراضات.', 1],
+      ['11:15', 'النهج القائم على حقوق الإنسان في التعامل مع الإعاقة', 'اتفاقية حقوق الأشخاص ذوي الإعاقة، والكرامة والإنصاف وعدم التمييز.', 2],
+      ['12:00', 'استراحة قهوة', 'تعارف وضيافة.', 'br'],
+      ['12:30', 'المشاركة', 'مشاركة فاعلة وتمثيل للأشخاص ذوي الإعاقة في صنع القرار.', 3],
+      ['13:15', 'نظرة على حقيبة اليونيسف التدريبية', 'تعريف قصير بمواد اليونيسف لشمول الأشخاص ذوي الإعاقة، وكيف تستفيد منها المنظمات.'],
+      ['13:25', 'تأمل ونقاش وخطة عمل وختام', 'أهم الخلاصات، وخطة عمل لممارسات أكثر شمولاً.']
     ],
-    k4: 'اليوم الثاني · الأحد 6 ديسمبر', t4: 'حوار حول الشمول وإمكانية الوصول', i4: 'كسر الحواجز، تعزيز الشمول، وضمان المشاركة الفاعلة.',
-    time2: '09:00 إلى 14:00', type2: 'جلسة حوارية',
+    k4: 'اليوم الثاني · الأحد 6 ديسمبر', t4: 'حوار حول شمول الأشخاص ذوي الإعاقة وإمكانية الوصول', i4: 'من الحقوق إلى المشاركة الفاعلة: كيف نبني مجتمعاً شاملاً لا يُترك فيه أحد؟',
+    time2: '10:00 إلى 14:00', type2: 'جلسة حوارية', who2: 'مدير الحوار: أحمد شلبيك',
     a2: [
-      ['09:00', 'التسجيل والترحيب', 'كلمة ترحيبية وتعريف بأهداف الحوار.'],
-      ['09:30', 'تجربة الواقع الافتراضي: أن تعيش الإقصاء', 'محاكاة تفاعلية لما تبدو عليه الحواجز من منظور الأشخاص ذوي الإعاقة.', 'vr'],
-      ['10:30', 'لعبة الحياة وجلسة تأمل', 'نتشارك ما عشناه ونربطه بالحواجز في الحياة اليومية.'],
-      ['11:00', 'استراحة قهوة', 'تعارف وضيافة.', 'br'],
-      ['11:30', 'حلقة نقاش: من الوعي إلى الفعل', 'نقاش يجمع المؤسسات والمنظمات وممثلي الأشخاص ذوي الإعاقة.'],
-      ['13:00', 'باب مفتوح', 'أسئلتكم وتجاربكم ومقترحاتكم.'],
-      ['13:30', 'الخلاصات والختام', 'أهم النقاط والتوصيات.']
+      ['10:00', 'التسجيل والترحيب', 'كلمة ترحيبية وتعريف بأهداف الجلسة الحوارية.'],
+      ['10:20', 'لعبة الحياة', 'نشاط تفاعلي من حقيبة اليونيسف التدريبية، نرى فيه كيف تفتح الظروف والحواجز أبواب الفرص أو تغلقها أمام الأشخاص ذوي الإعاقة.'],
+      ['11:00', 'حلقة نقاش: من الحقوق إلى المشاركة الفاعلة', 'نقاش مع إسراء الغالي واحميد الزيداني وزيد وممثل عن منظمات المجتمع المدني، حول ثلاثة محاور: الحقوق بين القانون والواقع، والمشاركة الفاعلة وصوت الأشخاص ذوي الإعاقة، ومنظمات المجتمع المدني كمحرّك للتغيير.'],
+      ['11:55', 'باب مفتوح', 'أسئلتكم وتجاربكم ومقترحاتكم مع المتحدثين.'],
+      ['12:15', 'استراحة قهوة', 'تعارف وضيافة.', 'br'],
+      ['12:30', 'تجربة الواقع الافتراضي: أن تعيش الإقصاء', 'محاكاة تفاعلية لأشكال الإقصاء والحواجز التي يواجهها الأشخاص ذوو الإعاقة.', 'vr'],
+      ['13:30', 'تأمل وخطوات عملية وختام', 'نربط لعبة الحياة والنقاش والتجربة بالحواجز في الحياة اليومية، ونتفق على خطوات عملية وتوصيات.']
     ],
     vr: 'المشاركة في تجربة الواقع الافتراضي اختيارية، وهي مصممة لتُتابَع بالصوت ومن وضع الجلوس.',
     k5: 'إمكانية الوصول', t5: 'رتّبنا المكان ليناسب الجميع', i5: 'هذه الترتيبات متوفرة في اليومين.',
@@ -76,9 +74,9 @@ const T = {
     titles: ['الدعوة', 'الرحلة', 'اليوم الأول', 'اليوم الثاني', 'إمكانية الوصول', 'تأكيد الحضور'],
     scripts: [
       'أهلاً بكم. هذه دعوة صُمِّمت لتصل إلى الجميع: تُقرأ، وتُسمع، وتُكبَّر حروفها. تتشرف منظمة ممكن، بالشراكة مع اليونيسف، وضمن مشروع لنتعاون الممول من الاتحاد الأوروبي، بدعوتكم إلى أيام الشمول، بمناسبة اليوم العالمي للأشخاص ذوي الإعاقة. يومي السبت والأحد، الخامس والسادس من ديسمبر، في مركز الموارد طرابلس، بحي الأندلس.',
-      'يومان متصلان، من الوعي إلى الفعل. في اليوم الأول نتعلّم معاً. وفي اليوم الثاني نعيش التجربة، ثم نتحاور. والأشخاص ذوو الإعاقة ومنظماتهم شركاء في هذا الحوار، لا ضيوف فقط.',
-      'اليوم الأول، السبت الخامس من ديسمبر، من الساعة التاسعة صباحاً حتى الواحدة والنصف ظهراً. جلسة توعوية بعنوان: منظمات مجتمع مدني شاملة للجميع. ست وحدات قصيرة: من نحن؟ ثم الوصمة الاجتماعية والتمييز. ثم النهج القائم على حقوق الإنسان. ثم المشاركة. ثم إزالة الحواجز وتقديم الدعم. وأخيراً، الدعم الفردي. مع استراحة قهوة عند الساعة الحادية عشرة.',
-      'اليوم الثاني، الأحد السادس من ديسمبر، من الساعة التاسعة صباحاً حتى الثانية ظهراً. نبدأ بتجربة واقع افتراضي، تضعك لدقائق في موقف الإقصاء. والمشاركة فيها اختيارية. ثم لعبة الحياة، وجلسة تأمل في ما عشناه. وبعد استراحة القهوة، حلقة نقاش بعنوان: من الوعي إلى الفعل. ثم باب مفتوح لأسئلتكم، وختام بالتوصيات.',
+      'يومان متصلان، من الوعي إلى الفعل. في اليوم الأول نتعلّم معاً، في جلسة توعوية مبنية على حقيبة اليونيسف التدريبية. وفي اليوم الثاني نلعب لعبة الحياة، ثم نتحاور، ثم نعيش تجربة الواقع الافتراضي. والأشخاص ذوو الإعاقة ومنظماتهم شركاء في هذا الحوار، لا ضيوف فقط.',
+      'اليوم الأول، السبت الخامس من ديسمبر، من الساعة العاشرة صباحاً حتى الثانية ظهراً. جلسة توعوية بعنوان: من الوعي بالحقوق إلى المشاركة الفاعلة والشمول. ثلاث وحدات: من نحن؟ ثم النهج القائم على حقوق الإنسان في التعامل مع الإعاقة. ثم المشاركة. مع استراحة قهوة عند الساعة الثانية عشرة. وبعدها نظرة سريعة على حقيبة اليونيسف التدريبية، ثم نقاش وخطة عمل وختام.',
+      'اليوم الثاني، الأحد السادس من ديسمبر، من الساعة العاشرة صباحاً حتى الثانية ظهراً. نبدأ بلعبة الحياة، وهي نشاط تفاعلي يُرينا كيف تفتح الظروف والحواجز أبواب الفرص أو تغلقها. ثم حلقة نقاش بعنوان: من الحقوق إلى المشاركة الفاعلة، يتبعها باب مفتوح لأسئلتكم. وبعد استراحة القهوة، تجربة واقع افتراضي تضعك لدقائق في موقف الإقصاء، والمشاركة فيها اختيارية. ونختم بجلسة تأمل وخطوات عملية.',
       'رتّبنا المكان ليناسب الجميع. مدخل بلا درج، ودورات مياه مهيأة، وممرات واضحة، وركن هادئ. ميكروفونات في كل الجلسات. مواد بخط كبير وبصيغ رقمية ميسّرة. وصف صوتي للمحتوى المرئي، ونصوص مكتوبة لكل ما يُسمع. ولن تُلتقط أي صورة دون موافقتكم.',
       'أخبرونا بحضوركم، وبما تحتاجونه لتكون مشاركتكم مريحة. اختاروا احتياجاتكم من القائمة، ثم أرسلوها لنا عبر واتساب بضغطة واحدة. مكانكم محفوظ، ونحن في انتظاركم.'
     ],
@@ -95,36 +93,34 @@ const T = {
     sim1: 'This is how an invitation looks when it is not made for everyone.', sim2: 'This invitation was made to reach everyone.',
     lead: 'Moomken Organization, in partnership with UNICEF, and as part of the Linataawan project funded by the European Union, is honored to invite you to two days of learning, experience and dialogue.',
     f1: 'Saturday 5 and Sunday 6 December 2026', f1s: 'Two connected days',
-    f2: 'From 09:00 in the morning', f2s: 'Day 1 until 13:30 · Day 2 until 14:00',
+    f2: 'From 10:00 to 14:00', f2s: 'On both days',
     f3: 'Tripoli Resource Center', f3s: 'Hay Al-Andalus',
     listen: 'Listen to this part', stopL: 'Stop the voice', tr: 'Text of the voice-over',
     k2: 'THE JOURNEY', t2: 'From awareness to action', i2: 'Two days designed as one journey.',
-    d1: 'We learn together', d1p: 'An awareness session in six short units: from understanding ourselves to removing barriers.',
-    d2: 'We experience and talk', d2p: 'A virtual reality experience, then a panel discussion that ends with practical recommendations.',
+    d1: 'We learn together', d1p: 'An awareness session built on the UNICEF training package: from understanding ourselves to rights and participation.',
+    d2: 'We experience and talk', d2p: 'The Game of Life, then a panel discussion, then a virtual reality experience, closing with practical actions.',
     day: 'Day', q2: 'Persons with disabilities and their organizations take part as contributors, not only as guests.',
-    k3: 'DAY 1 · SATURDAY 5 DECEMBER', t3: 'Inclusive civil society organizations', i3: 'An awareness session: understanding disability, rights and barriers.',
-    time1: '09:00 to 13:30', type1: 'Awareness session', unit: 'Unit',
+    k3: 'DAY 1 · SATURDAY 5 DECEMBER', t3: 'From rights awareness to meaningful participation and inclusion', i3: 'An awareness session: understanding disability, rights and participation.',
+    time1: '10:00 to 14:00', type1: 'Awareness session', unit: 'Unit', who1: 'Trainer: Ahmed Shlebik',
     a1: [
-      ['09:00', 'Registration and welcome', 'Opening remarks and the session objectives.'],
-      ['09:30', 'Who are we?', 'Identity, diversity, and disability beyond stereotypes.', 1],
-      ['10:00', 'Social stigma and discrimination', 'Misconceptions and their impact on persons with disabilities.', 2],
-      ['10:30', 'The human rights based approach', 'Dignity, equality and non-discrimination.', 3],
-      ['11:00', 'Coffee break', 'Networking and refreshments.', 'br'],
-      ['11:30', 'Participation', 'Meaningful participation and representation in decisions.', 4],
-      ['12:00', 'Removing barriers and providing support', 'Physical, communication, institutional and attitudinal barriers, and practical ways past them.', 5],
-      ['12:30', 'The individualized support approach', 'Individual needs and reasonable accommodation.', 6],
-      ['13:00', 'Reflection, discussion and closing', 'Key takeaways and recommendations for inclusive practice.']
+      ['10:00', 'Registration and welcome', 'Opening remarks and the session objectives.'],
+      ['10:30', 'Who are we?', 'Identity, diversity, and disability beyond stereotypes and assumptions.', 1],
+      ['11:15', 'The human rights based approach to disability', 'The CRPD, dignity, equity and non-discrimination.', 2],
+      ['12:00', 'Coffee break', 'Networking and refreshments.', 'br'],
+      ['12:30', 'Participation', 'Meaningful participation and representation of persons with disabilities in decisions.', 3],
+      ['13:15', 'A look at the UNICEF training package', 'A short introduction to the UNICEF disability inclusion materials and how organizations can use them.'],
+      ['13:25', 'Reflection, discussion, action plan and closing', 'Key takeaways and an action plan for inclusive practice.']
     ],
-    k4: 'DAY 2 · SUNDAY 6 DECEMBER', t4: 'A dialogue on inclusion and accessibility', i4: 'Breaking barriers, promoting inclusion and ensuring meaningful participation.',
-    time2: '09:00 to 14:00', type2: 'Dialogue session',
+    k4: 'DAY 2 · SUNDAY 6 DECEMBER', t4: 'A dialogue on disability inclusion and accessibility', i4: 'From rights to meaningful participation: how do we build an inclusive society where no one is left behind?',
+    time2: '10:00 to 14:00', type2: 'Dialogue session', who2: 'Moderator: Ahmed Shlebik',
     a2: [
-      ['09:00', 'Registration and welcome', 'Welcoming remarks and the dialogue objectives.'],
-      ['09:30', 'VR experience: experiencing exclusion', 'An interactive simulation of barriers, from the perspective of persons with disabilities.', 'vr'],
-      ['10:30', 'The Game of Life and reflection', 'We share what we lived and connect it to everyday barriers.'],
-      ['11:00', 'Coffee break', 'Networking and refreshments.', 'br'],
-      ['11:30', 'Panel: from awareness to action', 'Institutions, organizations and representatives of persons with disabilities in one discussion.'],
-      ['13:00', 'Open floor', 'Your questions, experiences and proposals.'],
-      ['13:30', 'Key takeaways and closing', 'Main points and recommendations.']
+      ['10:00', 'Registration and welcome', 'Welcoming remarks and the dialogue objectives.'],
+      ['10:20', 'The Game of Life', 'An interactive activity from the UNICEF training package that shows how life circumstances and barriers open or close opportunities for persons with disabilities.'],
+      ['11:00', 'Panel: from rights to meaningful participation', 'A discussion with Esraa Elghali, Ahmeed Zedani, Zaid and a civil society representative on three themes: rights between law and reality, meaningful participation and the voice of persons with disabilities, and civil society as a driver of change.'],
+      ['11:55', 'Open floor', 'Your questions, experiences and proposals with the panelists.'],
+      ['12:15', 'Coffee break', 'Networking and refreshments.', 'br'],
+      ['12:30', 'VR experience: experiencing exclusion', 'An interactive simulation of the forms of exclusion and barriers that persons with disabilities face.', 'vr'],
+      ['13:30', 'Reflection, actions and closing', 'We connect the Game of Life, the panel and the VR experience to everyday barriers, and agree on practical actions and recommendations.']
     ],
     vr: 'Taking part in the VR experience is your choice. It is designed to be followed by sound and while seated.',
     k5: 'ACCESSIBILITY', t5: 'We prepared the place for everyone', i5: 'These arrangements are in place on both days.',
@@ -150,9 +146,9 @@ const T = {
     titles: ['The invitation', 'The journey', 'Day 1', 'Day 2', 'Accessibility', 'RSVP'],
     scripts: [
       'Welcome. This invitation was made to reach everyone: you can read it, listen to it, or make its text larger. Moomken Organization, in partnership with UNICEF, and as part of the Linataawan project funded by the European Union, is honored to invite you to the Inclusion Days, marking the International Day of Persons with Disabilities. Saturday and Sunday, the fifth and sixth of December, at the Tripoli Resource Center, Hay Al-Andalus.',
-      'Two connected days, from awareness to action. On day one, we learn together. On day two, we live the experience, and then we talk. Persons with disabilities and their organizations take part as contributors, not only as guests.',
-      'Day one. Saturday, the fifth of December, from nine in the morning until one thirty. An awareness session called: Inclusive civil society organizations. Six short units. Who are we? Social stigma and discrimination. The human rights based approach to disability. Participation. Removing barriers and providing support. And last, individualized support. With a coffee break at eleven.',
-      'Day two. Sunday, the sixth of December, from nine in the morning until two in the afternoon. We begin with a virtual reality experience that places you, for a few minutes, inside exclusion. Taking part is your choice. Then the Game of Life, and a reflection on what we lived. After the coffee break, a panel discussion: From awareness to action. Then an open floor for your questions, and a closing with recommendations.',
+      "Two connected days, from awareness to action. On day one, we learn together, in an awareness session built on UNICEF's disability inclusion training package. On day two, we play the Game of Life, then we talk, then we live a virtual reality experience. Persons with disabilities and their organizations take part as contributors, not only as guests.",
+      "Day one. Saturday, the fifth of December, from ten in the morning until two in the afternoon. An awareness session called: From rights awareness to meaningful participation and inclusion. Three units. Who are we? The human rights based approach to disability. And participation. With a coffee break at twelve. After that, a short look at UNICEF's training package, then discussion, an action plan, and closing.",
+      'Day two. Sunday, the sixth of December, from ten in the morning until two in the afternoon. We begin with the Game of Life, an interactive activity that shows how life circumstances and barriers open or close opportunities. Then a panel discussion: From rights to meaningful participation, followed by an open floor for your questions. After the coffee break, a virtual reality experience places you, for a few minutes, inside exclusion. Taking part is your choice. We close with reflection and practical actions.',
       'We prepared the place for everyone. Step-free access, accessible toilets, clear pathways, and a quiet area. Microphones in every session. Materials in large print and accessible digital formats. Spoken description of visual content, and written transcripts for all audio. And no photograph will be taken without your consent.',
       'Tell us you are coming, and what you need to take part comfortably. Choose your needs from the list, then send them to us on WhatsApp with one tap. Your place is saved, and we look forward to seeing you.'
     ],
@@ -215,9 +211,9 @@ function render() {
     <div class="jr"><div class="d"><b aria-hidden="true">1</b><p class="sr">${t.day} 1</p><h3>${esc(t.d1)}</h3><p>${esc(t.d1p)}</p></div><div class="ar" aria-hidden="true">${I.arrow}</div><div class="d"><b aria-hidden="true">2</b><p class="sr">${t.day} 2</p><h3>${esc(t.d2)}</h3><p>${esc(t.d2p)}</p></div></div>
     <p class="quote">${esc(t.q2)}</p></div></section>
   <section id="s2" aria-labelledby="h2"><div class="wrap">${head(2, t.k3, t.t3, t.i3)}
-    <ul class="dayhead"><li>${t.time1}</li><li class="o">${esc(t.type1)}</li></ul><div class="card">${agenda(t.a1)}</div></div></section>
+    <ul class="dayhead"><li>${t.time1}</li><li class="o">${esc(t.type1)}</li><li>${esc(t.who1)}</li></ul><div class="card">${agenda(t.a1)}</div></div></section>
   <section id="s3" aria-labelledby="h3"><div class="wrap">${head(3, t.k4, t.t4, t.i4)}
-    <ul class="dayhead"><li>${t.time2}</li><li class="o">${esc(t.type2)}</li></ul><div class="card">${agenda(t.a2)}</div></div></section>
+    <ul class="dayhead"><li>${t.time2}</li><li class="o">${esc(t.type2)}</li><li>${esc(t.who2)}</li></ul><div class="card">${agenda(t.a2)}</div></div></section>
   <section id="s4" aria-labelledby="h4"><div class="wrap">${head(4, t.k5, t.t5, t.i5)}
     <div class="grid4">${t.acc.map((a, i) => `<div class="card">${accIcons[i]}<h3>${esc(a[0])}</h3><ul>${a[1].map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div></div></section>
   <section id="s5" aria-labelledby="h5"><div class="wrap">${head(5, t.k6, t.t6, t.i6)}
@@ -252,7 +248,7 @@ const sectionEl = i => i === 0 ? $('#hero') : $('#s' + i);
 function play(i, auto) {
   if (i < 0 || i > 5) return stopVoice();
   cur = i; chain = auto || chain;
-  au.src = `aud/${S.lang}_${i + 1}.mp3?v=2`; au.play().catch(() => { });
+  au.src = `aud/${S.lang}_${i + 1}.mp3?v=3`; au.play().catch(() => { });
   $('#player').hidden = false; $('#pTitle').textContent = `${t.part} ${i + 1} ${t.of} 6 · ${t.titles[i]}`;
   $('#tVoice').setAttribute('aria-pressed', 'true');
   const el = sectionEl(i); if (el) el.scrollIntoView({ behavior: S.rm ? 'auto' : 'smooth', block: 'start' });
