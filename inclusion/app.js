@@ -4,8 +4,8 @@ const CONFIG = {
   phoneShown: '091-2617410',
   mapUrl: 'https://www.google.com/maps/search/?api=1&query=32.8745835%2C13.1329629',
   days: [
-    { start: '20261205T080000Z', end: '20261205T120000Z' },   // 10:00 to 14:00 Libya time
-    { start: '20261206T080000Z', end: '20261206T120000Z' }    // 10:00 to 14:00 Libya time
+    { start: '20261219T080000Z', end: '20261219T120000Z' },   // 10:00 to 14:00 Libya time
+    { start: '20261220T080000Z', end: '20261220T120000Z' }    // 10:00 to 14:00 Libya time
   ]
 };
 
@@ -13,14 +13,14 @@ const T = {
   ar: {
     dir: 'rtl', other: 'English', skip: 'تخطَّ إلى المحتوى', tools: 'أدوات الوصول',
     logoAlt: 'مركز الموارد طرابلس، مشروع لنتعاون',
-    gT: 'أيام الشمول', gS: 'دعوة · 5 و6 ديسمبر 2026', gQ: 'كيف تحب أن تستقبل الدعوة؟',
+    gT: 'أيام الشمول', gS: 'دعوة · 19 و20 ديسمبر 2026', gQ: 'كيف تحب أن تستقبل الدعوة؟',
     gL1: 'استمع إليها', gL2: 'صوت يقرأ لك الدعوة كاملة، حوالي دقيقتين ونصف',
     gR1: 'اقرأها', gR2: 'يمكنك تكبير الخط وتغيير الألوان من الشريط في الأسفل',
     chip: 'اليوم العالمي للأشخاص ذوي الإعاقة',
     h1a: 'أيام', h1b: 'الشمول',
     sim1: 'هكذا تبدو الدعوة حين لا تُصمَّم للجميع.', sim2: 'هذه الدعوة صُمِّمت لتصل إلى الجميع.',
-    lead: 'تتشرف منظمة ممكن، بالشراكة مع اليونيسف، وضمن مشروع لنتعاون الممول من الاتحاد الأوروبي، بدعوتكم إلى يومين من التعلّم والتجربة والحوار.',
-    f1: 'السبت 5 والأحد 6 ديسمبر 2026', f1s: 'يومان متصلان',
+    lead: 'تتشرف منظمة ممكن، بالتعاون مع اليونيسف، وضمن مشروع لنتعاون الممول من الاتحاد الأوروبي، بدعوتكم إلى يومين من التعلّم والتجربة والحوار.',
+    f1: 'السبت 19 والأحد 20 ديسمبر 2026', f1s: 'يومان متصلان',
     f2: 'من 10:00 صباحاً إلى 14:00', f2s: 'في اليومين',
     f3: 'مركز الموارد طرابلس', f3s: 'حي الأندلس',
     listen: 'استمع لهذا الجزء', stopL: 'أوقف الصوت', tr: 'نص التعليق الصوتي',
@@ -28,7 +28,7 @@ const T = {
     d1: 'نتعلّم معاً', d1p: 'جلسة توعوية مبنية على حقيبة اليونيسف التدريبية: من فهم أنفسنا إلى الحقوق والمشاركة.',
     d2: 'نعيش ونتحاور', d2p: 'لعبة الحياة، ثم حلقة نقاش، ثم تجربة واقع افتراضي، وختام بخطوات عملية.',
     day: 'اليوم', q2: 'الأشخاص ذوو الإعاقة ومنظماتهم شركاء في هذا الحوار، لا ضيوف فقط.',
-    k3: 'اليوم الأول · السبت 5 ديسمبر', t3: 'من الوعي بالحقوق إلى المشاركة الفاعلة والشمول', i3: 'جلسة توعوية: فهم الإعاقة، والحقوق، والمشاركة.',
+    k3: 'اليوم الأول · السبت 19 ديسمبر', t3: 'من الوعي بالحقوق إلى المشاركة الفاعلة والشمول', i3: 'جلسة توعوية: فهم الإعاقة، والحقوق، والمشاركة.',
     time1: '10:00 إلى 14:00', type1: 'جلسة توعوية', unit: 'وحدة', who1: 'المدرب: أحمد شلبيك',
     a1: [
       ['10:00', 'التسجيل والترحيب', 'كلمة افتتاحية وتعريف بأهداف الجلسة.'],
@@ -39,7 +39,7 @@ const T = {
       ['13:15', 'نظرة على حقيبة اليونيسف التدريبية', 'تعريف قصير بمواد اليونيسف لشمول الأشخاص ذوي الإعاقة، وكيف تستفيد منها المنظمات.'],
       ['13:25', 'تأمل ونقاش وخطة عمل وختام', 'أهم الخلاصات، وخطة عمل لممارسات أكثر شمولاً.']
     ],
-    k4: 'اليوم الثاني · الأحد 6 ديسمبر', t4: 'حوار حول شمول الأشخاص ذوي الإعاقة وإمكانية الوصول', i4: 'من الحقوق إلى المشاركة الفاعلة: كيف نبني مجتمعاً شاملاً لا يُترك فيه أحد؟',
+    k4: 'اليوم الثاني · الأحد 20 ديسمبر', t4: 'حوار حول شمول الأشخاص ذوي الإعاقة وإمكانية الوصول', i4: 'من الحقوق إلى المشاركة الفاعلة: كيف نبني مجتمعاً شاملاً لا يُترك فيه أحد؟',
     time2: '10:00 إلى 14:00', type2: 'جلسة حوارية', who2: 'مدير الحوار: أحمد شلبيك',
     a2: [
       ['10:00', 'التسجيل والترحيب', 'كلمة ترحيبية وتعريف بأهداف الجلسة الحوارية.'],
@@ -59,7 +59,7 @@ const T = {
       ['السلامة', ['مخارج طوارئ مهيأة', 'فريق مُطّلع ومستعد للمساعدة', 'استخدام نظارة الواقع الافتراضي اختياري']]
     ],
     k6: 'تأكيد الحضور', t6: 'أخبرونا بحضوركم وبما تحتاجونه', i6: 'املؤوا ما يناسبكم، ثم أرسلوه لنا عبر واتساب بضغطة واحدة.',
-    fName: 'الاسم', fOrg: 'المنظمة أو الجهة (اختياري)', fDays: 'أي يوم ستحضرون؟', fD1: 'اليوم الأول: السبت 5 ديسمبر', fD2: 'اليوم الثاني: الأحد 6 ديسمبر',
+    fName: 'الاسم', fOrg: 'المنظمة أو الجهة (اختياري)', fDays: 'أي يوم ستحضرون؟', fD1: 'اليوم الأول: السبت 19 ديسمبر', fD2: 'اليوم الثاني: الأحد 20 ديسمبر',
     fNeeds: 'ما الذي يجعل مشاركتكم مريحة؟ (اختياري)',
     needs: ['الدخول بكرسي متحرك', 'مترجم لغة إشارة', 'مواد بخط كبير', 'مواد بصيغة رقمية تُقرأ بقارئ الشاشة', 'مقعد قريب من المنصة', 'يرافقني شخص مساعد'],
     fOther: 'احتياج آخر أو ملاحظة (اختياري)', send: 'أرسل عبر واتساب',
@@ -67,16 +67,16 @@ const T = {
     note: 'المقاعد محدودة: حتى 30 مشاركاً، من 2 إلى 3 أشخاص من كل منظمة.',
     msgHi: 'السلام عليكم، أؤكد حضوري لأيام الشمول في مركز الموارد طرابلس.', msgName: 'الاسم', msgOrg: 'الجهة', msgDays: 'الأيام', msgNeeds: 'احتياجاتي', msgOther: 'ملاحظة',
     needName: 'من فضلك اكتب الاسم أولاً.',
-    disc: 'مشروع لنتعاون ممول من قبل الاتحاد الأوروبي في ليبيا. تُنظَّم أيام الشمول بالشراكة مع اليونيسف.',
+    disc: 'مشروع لنتعاون ممول من قبل الاتحاد الأوروبي في ليبيا. تُنظَّم أيام الشمول بالتعاون مع اليونيسف.',
     tVoice: 'الصوت', tBig: 'حجم الخط', tHC: 'تباين عالٍ', tRM: 'حركة أقل',
     aBig: ['حجم الخط: عادي', 'حجم الخط: كبير', 'حجم الخط: أكبر'], aHC: ['التباين العالي متوقف', 'التباين العالي يعمل'], aRM: ['الحركة تعمل', 'الحركة أقل'],
     pPrev: 'الجزء السابق', pNext: 'الجزء التالي', pPlay: 'تشغيل أو إيقاف مؤقت', pStop: 'إغلاق الصوت', part: 'الجزء', of: 'من',
     titles: ['الدعوة', 'الرحلة', 'اليوم الأول', 'اليوم الثاني', 'إمكانية الوصول', 'تأكيد الحضور'],
     scripts: [
-      'أهلاً بكم. هذه دعوة صُمِّمت لتصل إلى الجميع: تُقرأ، وتُسمع، وتُكبَّر حروفها. تتشرف منظمة ممكن، بالشراكة مع اليونيسف، وضمن مشروع لنتعاون الممول من الاتحاد الأوروبي، بدعوتكم إلى أيام الشمول، بمناسبة اليوم العالمي للأشخاص ذوي الإعاقة. يومي السبت والأحد، الخامس والسادس من ديسمبر، في مركز الموارد طرابلس، بحي الأندلس.',
+      'أهلاً بكم. هذه دعوة صُمِّمت لتصل إلى الجميع: تُقرأ، وتُسمع، وتُكبَّر حروفها. تتشرف منظمة ممكن، بالتعاون مع اليونيسف، وضمن مشروع لنتعاون الممول من الاتحاد الأوروبي، بدعوتكم إلى أيام الشمول، بمناسبة اليوم العالمي للأشخاص ذوي الإعاقة. يومي السبت والأحد، التاسع عشر والعشرين من ديسمبر، في مركز الموارد طرابلس، بحي الأندلس.',
       'يومان متصلان، من الوعي إلى الفعل. في اليوم الأول نتعلّم معاً، في جلسة توعوية مبنية على حقيبة اليونيسف التدريبية. وفي اليوم الثاني نلعب لعبة الحياة، ثم نتحاور، ثم نعيش تجربة الواقع الافتراضي. والأشخاص ذوو الإعاقة ومنظماتهم شركاء في هذا الحوار، لا ضيوف فقط.',
-      'اليوم الأول، السبت الخامس من ديسمبر، من الساعة العاشرة صباحاً حتى الثانية ظهراً. جلسة توعوية بعنوان: من الوعي بالحقوق إلى المشاركة الفاعلة والشمول. ثلاث وحدات: من نحن؟ ثم النهج القائم على حقوق الإنسان في التعامل مع الإعاقة. ثم المشاركة. مع استراحة قهوة عند الساعة الثانية عشرة. وبعدها نظرة سريعة على حقيبة اليونيسف التدريبية، ثم نقاش وخطة عمل وختام.',
-      'اليوم الثاني، الأحد السادس من ديسمبر، من الساعة العاشرة صباحاً حتى الثانية ظهراً. نبدأ بلعبة الحياة، وهي نشاط تفاعلي يُرينا كيف تفتح الظروف والحواجز أبواب الفرص أو تغلقها. ثم حلقة نقاش بعنوان: من الحقوق إلى المشاركة الفاعلة، يتبعها باب مفتوح لأسئلتكم. وبعد استراحة القهوة، تجربة واقع افتراضي تضعك لدقائق في موقف الإقصاء، والمشاركة فيها اختيارية. ونختم بجلسة تأمل وخطوات عملية.',
+      'اليوم الأول، السبت التاسع عشر من ديسمبر، من الساعة العاشرة صباحاً حتى الثانية ظهراً. جلسة توعوية بعنوان: من الوعي بالحقوق إلى المشاركة الفاعلة والشمول. ثلاث وحدات: من نحن؟ ثم النهج القائم على حقوق الإنسان في التعامل مع الإعاقة. ثم المشاركة. مع استراحة قهوة عند الساعة الثانية عشرة. وبعدها نظرة سريعة على حقيبة اليونيسف التدريبية، ثم نقاش وخطة عمل وختام.',
+      'اليوم الثاني، الأحد العشرون من ديسمبر، من الساعة العاشرة صباحاً حتى الثانية ظهراً. نبدأ بلعبة الحياة، وهي نشاط تفاعلي يُرينا كيف تفتح الظروف والحواجز أبواب الفرص أو تغلقها. ثم حلقة نقاش بعنوان: من الحقوق إلى المشاركة الفاعلة، يتبعها باب مفتوح لأسئلتكم. وبعد استراحة القهوة، تجربة واقع افتراضي تضعك لدقائق في موقف الإقصاء، والمشاركة فيها اختيارية. ونختم بجلسة تأمل وخطوات عملية.',
       'رتّبنا المكان ليناسب الجميع. مدخل بلا درج، ودورات مياه مهيأة، وممرات واضحة، وركن هادئ. ميكروفونات في كل الجلسات. مواد بخط كبير وبصيغ رقمية ميسّرة. وصف صوتي للمحتوى المرئي، ونصوص مكتوبة لكل ما يُسمع. ولن تُلتقط أي صورة دون موافقتكم.',
       'أخبرونا بحضوركم، وبما تحتاجونه لتكون مشاركتكم مريحة. اختاروا احتياجاتكم من القائمة، ثم أرسلوها لنا عبر واتساب بضغطة واحدة. مكانكم محفوظ، ونحن في انتظاركم.'
     ],
@@ -85,14 +85,14 @@ const T = {
   en: {
     dir: 'ltr', other: 'العربية', skip: 'Skip to content', tools: 'Accessibility tools',
     logoAlt: 'Tripoli Resource Center, Linataawan project',
-    gT: 'Inclusion Days', gS: 'Invitation · 5 and 6 December 2026', gQ: 'How would you like to receive this invitation?',
+    gT: 'Inclusion Days', gS: 'Invitation · 19 and 20 December 2026', gQ: 'How would you like to receive this invitation?',
     gL1: 'Listen to it', gL2: 'A voice reads the full invitation, about two and a half minutes',
     gR1: 'Read it', gR2: 'You can enlarge the text and change colors from the bar below',
     chip: 'International Day of Persons with Disabilities',
     h1a: 'Inclusion', h1b: 'Days',
     sim1: 'This is how an invitation looks when it is not made for everyone.', sim2: 'This invitation was made to reach everyone.',
-    lead: 'Moomken Organization, in partnership with UNICEF, and as part of the Linataawan project funded by the European Union, is honored to invite you to two days of learning, experience and dialogue.',
-    f1: 'Saturday 5 and Sunday 6 December 2026', f1s: 'Two connected days',
+    lead: 'Moomken Organization, in collaboration with UNICEF, and as part of the Linataawan project funded by the European Union, is honored to invite you to two days of learning, experience and dialogue.',
+    f1: 'Saturday 19 and Sunday 20 December 2026', f1s: 'Two connected days',
     f2: 'From 10:00 to 14:00', f2s: 'On both days',
     f3: 'Tripoli Resource Center', f3s: 'Hay Al-Andalus',
     listen: 'Listen to this part', stopL: 'Stop the voice', tr: 'Text of the voice-over',
@@ -131,7 +131,7 @@ const T = {
       ['Safety', ['Accessible emergency exits', 'A briefed team ready to help', 'Using the VR headset is voluntary']]
     ],
     k6: 'RSVP', t6: 'Tell us you are coming and what you need', i6: 'Fill in what applies, then send it to us on WhatsApp with one tap.',
-    fName: 'Name', fOrg: 'Organization (optional)', fDays: 'Which day will you attend?', fD1: 'Day 1: Saturday 5 December', fD2: 'Day 2: Sunday 6 December',
+    fName: 'Name', fOrg: 'Organization (optional)', fDays: 'Which day will you attend?', fD1: 'Day 1: Saturday 19 December', fD2: 'Day 2: Sunday 20 December',
     fNeeds: 'What would make taking part comfortable for you? (optional)',
     needs: ['Wheelchair access', 'Sign language interpreter', 'Large-print materials', 'Digital materials for a screen reader', 'A seat close to the stage', 'A personal assistant comes with me'],
     fOther: 'Another need or a note (optional)', send: 'Send on WhatsApp',
@@ -139,16 +139,16 @@ const T = {
     note: 'Places are limited: up to 30 participants, 2 to 3 people per organization.',
     msgHi: 'Hello, I confirm my attendance at the Inclusion Days at the Tripoli Resource Center.', msgName: 'Name', msgOrg: 'Organization', msgDays: 'Days', msgNeeds: 'My needs', msgOther: 'Note',
     needName: 'Please write the name first.',
-    disc: 'Linataawan project is funded by the European Union in Libya. The Inclusion Days are organized in partnership with UNICEF.',
+    disc: 'Linataawan project is funded by the European Union in Libya. The Inclusion Days are organized in collaboration with UNICEF.',
     tVoice: 'Voice', tBig: 'Text size', tHC: 'High contrast', tRM: 'Less motion',
     aBig: ['Text size: normal', 'Text size: large', 'Text size: larger'], aHC: ['High contrast off', 'High contrast on'], aRM: ['Motion on', 'Less motion'],
     pPrev: 'Previous part', pNext: 'Next part', pPlay: 'Play or pause', pStop: 'Close the voice', part: 'Part', of: 'of',
     titles: ['The invitation', 'The journey', 'Day 1', 'Day 2', 'Accessibility', 'RSVP'],
     scripts: [
-      'Welcome. This invitation was made to reach everyone: you can read it, listen to it, or make its text larger. Moomken Organization, in partnership with UNICEF, and as part of the Linataawan project funded by the European Union, is honored to invite you to the Inclusion Days, marking the International Day of Persons with Disabilities. Saturday and Sunday, the fifth and sixth of December, at the Tripoli Resource Center, Hay Al-Andalus.',
+      'Welcome. This invitation was made to reach everyone: you can read it, listen to it, or make its text larger. Moomken Organization, in collaboration with UNICEF, and as part of the Linataawan project funded by the European Union, is honored to invite you to the Inclusion Days, marking the International Day of Persons with Disabilities. Saturday and Sunday, the nineteenth and twentieth of December, at the Tripoli Resource Center, Hay Al-Andalus.',
       "Two connected days, from awareness to action. On day one, we learn together, in an awareness session built on UNICEF's disability inclusion training package. On day two, we play the Game of Life, then we talk, then we live a virtual reality experience. Persons with disabilities and their organizations take part as contributors, not only as guests.",
-      "Day one. Saturday, the fifth of December, from ten in the morning until two in the afternoon. An awareness session called: From rights awareness to meaningful participation and inclusion. Three units. Who are we? The human rights based approach to disability. And participation. With a coffee break at twelve. After that, a short look at UNICEF's training package, then discussion, an action plan, and closing.",
-      'Day two. Sunday, the sixth of December, from ten in the morning until two in the afternoon. We begin with the Game of Life, an interactive activity that shows how life circumstances and barriers open or close opportunities. Then a panel discussion: From rights to meaningful participation, followed by an open floor for your questions. After the coffee break, a virtual reality experience places you, for a few minutes, inside exclusion. Taking part is your choice. We close with reflection and practical actions.',
+      "Day one. Saturday, the nineteenth of December, from ten in the morning until two in the afternoon. An awareness session called: From rights awareness to meaningful participation and inclusion. Three units. Who are we? The human rights based approach to disability. And participation. With a coffee break at twelve. After that, a short look at UNICEF's training package, then discussion, an action plan, and closing.",
+      'Day two. Sunday, the twentieth of December, from ten in the morning until two in the afternoon. We begin with the Game of Life, an interactive activity that shows how life circumstances and barriers open or close opportunities. Then a panel discussion: From rights to meaningful participation, followed by an open floor for your questions. After the coffee break, a virtual reality experience places you, for a few minutes, inside exclusion. Taking part is your choice. We close with reflection and practical actions.',
       'We prepared the place for everyone. Step-free access, accessible toilets, clear pathways, and a quiet area. Microphones in every session. Materials in large print and accessible digital formats. Spoken description of visual content, and written transcripts for all audio. And no photograph will be taken without your consent.',
       'Tell us you are coming, and what you need to take part comfortably. Choose your needs from the list, then send them to us on WhatsApp with one tap. Your place is saved, and we look forward to seeing you.'
     ],
@@ -191,12 +191,12 @@ function head(i, k, title, intro) {
 }
 function ics(i) {
   const d = CONFIG.days[i];
-  const body = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Moomken//Inclusion Days//AR', 'BEGIN:VEVENT', 'UID:inclusion-day' + (i + 1) + '@moomken.org', 'DTSTAMP:20261202T000000Z', 'DTSTART:' + d.start, 'DTEND:' + d.end, 'SUMMARY:' + t.calT[i], 'LOCATION:' + t.calL.replace(/,/g, '\\,'), 'URL:' + CONFIG.mapUrl, 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+  const body = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Moomken//Inclusion Days//AR', 'BEGIN:VEVENT', 'UID:inclusion-day' + (i + 1) + '@moomken.org', 'DTSTAMP:20261207T000000Z', 'DTSTART:' + d.start, 'DTEND:' + d.end, 'SUMMARY:' + t.calT[i], 'LOCATION:' + t.calL.replace(/,/g, '\\,'), 'URL:' + CONFIG.mapUrl, 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
   return 'data:text/calendar;charset=utf-8,' + encodeURIComponent(body);
 }
 function render() {
   t = T[S.lang]; H.lang = S.lang; H.dir = t.dir;
-  document.title = S.lang === 'ar' ? 'دعوة: أيام الشمول · 5 و6 ديسمبر 2026 · مركز الموارد طرابلس' : 'Invitation: Inclusion Days · 5 and 6 December 2026 · Tripoli Resource Center';
+  document.title = S.lang === 'ar' ? 'دعوة: أيام الشمول · 19 و20 ديسمبر 2026 · مركز الموارد طرابلس' : 'Invitation: Inclusion Days · 19 and 20 December 2026 · Tripoli Resource Center';
   $('#skip').textContent = t.skip; $('#bar').setAttribute('aria-label', t.tools);
   $('#gLogo').alt = t.logoAlt; $('#hLogo').alt = t.logoAlt;
   for (const k of ['gT', 'gS', 'gQ', 'gL1', 'gL2', 'gR1', 'gR2']) $('#' + k).textContent = t[k];
@@ -248,7 +248,7 @@ const sectionEl = i => i === 0 ? $('#hero') : $('#s' + i);
 function play(i, auto) {
   if (i < 0 || i > 5) return stopVoice();
   cur = i; chain = auto || chain;
-  au.src = `aud/${S.lang}_${i + 1}.mp3?v=3`; au.play().catch(() => { });
+  au.src = `aud/${S.lang}_${i + 1}.mp3?v=4`; au.play().catch(() => { });
   $('#player').hidden = false; $('#pTitle').textContent = `${t.part} ${i + 1} ${t.of} 6 · ${t.titles[i]}`;
   $('#tVoice').setAttribute('aria-pressed', 'true');
   const el = sectionEl(i); if (el) el.scrollIntoView({ behavior: S.rm ? 'auto' : 'smooth', block: 'start' });
